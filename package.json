@@ -1,0 +1,13 @@
+{
+  "name": "tuwaze",
+  "version": "1.0.0",
+  "description": "A civic engagement and community safety platform that empowers residents of Eldoret to report issues, access justice information, and participate in local governance — all in one place.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
